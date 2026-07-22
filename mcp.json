@@ -1,0 +1,72 @@
+{
+  "servers": {
+    "ado": {
+      "type": "stdio",
+      "command": "agency",
+      "args": [
+        "mcp",
+        "ado",
+        "--organization",
+        "o365exchange"
+      ]
+    },
+    "learn": {
+      "type": "stdio",
+      "command": "agency",
+      "args": [
+        "mcp",
+        "msft-learn"
+      ]
+    },
+    "eschat": {
+      "type": "stdio",
+      "command": "agency",
+      "args": [
+        "mcp",
+        "es-chat"
+      ]
+    },
+    "icm": {
+      "type": "stdio",
+      "command": "agency",
+      "args": [
+        "mcp",
+        "icm"
+      ]
+    },
+    "kusto-o365": {
+      "type": "stdio",
+      "command": "agency",
+      "args": [
+        "mcp",
+        "kusto",
+        "--service-uri",
+        "https://o365monwus.westus.kusto.windows.net"
+      ]
+    },
+    "S360": {
+      "type": "stdio",
+      "command": "agency",
+      "args": [
+        "mcp",
+        "remote",
+        "--url",
+        "https://mcp.vnext.s360.msftcloudes.com/"
+      ]
+    },
+    "teams": {
+      "command": "agency",
+      "args": [
+        "mcp",
+        "teams"
+      ]
+    },
+    "enghub": {
+      "command": "agency",
+      "args": [
+        "mcp",
+        "enghub"
+      ]
+    }
+  }
+}
